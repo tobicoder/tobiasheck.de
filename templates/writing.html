@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "_macros.html" import row %}
+{% block content %}
+<div class="wrap narrow">
+  <div class="page-head">
+    {% if active_tag %}<a class="more" href="/writing/">← All writing</a>{% endif %}
+    <h1 class="display">{% if active_tag %}{{ active_tag }}{% else %}Writing{% endif %}</h1>
+    <p class="lead">{% if active_tag and active_text %}{{ active_text }}{% else %}{{ site.writing_intro }}{% endif %}</p>
+  </div>
+
+  <ul class="filters" aria-label="Filter by topic">
+    <li><a class="pill" href="/writing/"{% if not active_tag %} aria-current="page"{% endif %}>All<span class="count">{{ total }}</span></a></li>
+    {% for t in topics if t.count %}
+    <li><a class="pill" href="{{ t.url }}"{% if t.name == active_tag %} aria-current="page"{% endif %}>{{ t.name }}<span class="count">{{ t.count }}</span></a></li>
+    {% endfor %}
+  </ul>
+
+  <div class="listbar">
+    <span>{{ posts|length }} {{ 'post' if posts|length == 1 else 'posts' }}{% if active_tag %} tagged {{ active_tag }}{% endif %}</span>
+    <span>Notes are short · Essays are longer</span>
+  </div>
+
+  {% if posts %}
+  <ol class="postlist">
+    {% for p in posts %}{{ row(p) }}{% endfor %}
+  </ol>
+  {% else %}
+  <p class="empty">First posts are on their way.</p>
+  {% endif %}
+</div>
+{% endblock %}

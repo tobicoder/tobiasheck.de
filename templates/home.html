@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, contact %}
+{% block content %}
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">{{ site.home.eyebrow }}</p>
+      <h1 class="display">{{ site.home.headline }}</h1>
+      <p class="lead">{{ site.home.intro }}</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="/writing/">Read my writing</a>
+        <a class="btn btn-ghost" href="/work/">About my work</a>
+      </div>
+    </div>
+    <img class="hero-photo" src="/img/portrait.jpg" alt="Portrait of {{ site.author }}" width="340" height="425">
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2">Latest writing</h2>
+      {% if posts %}<a class="more" href="/writing/">All posts →</a>{% endif %}
+    </div>
+    {% if posts %}
+    <div class="grid">
+      {% for p in posts[:3] %}{{ card(p) }}{% endfor %}
+    </div>
+    {% else %}
+    <p class="muted" style="margin:0">First posts are on their way.</p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="h2" style="margin-bottom:40px">What I write about</h2>
+    <div class="grid-topics">
+      {% for t in topics %}
+      <a class="card topic" href="{{ t.url if t.count else '/writing/' }}"><strong>{{ t.name }}</strong><span>{{ t.text }}</span></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section section-white">
+  <div class="wrap split">
+    <h2 class="h2">About</h2>
+    <div class="prose-block">
+      {% for para in site.home.about %}<p>{{ para }}</p>{% endfor %}
+      <a class="more" href="/work/">More about my work →</a>
+    </div>
+  </div>
+</section>
+
+{{ contact(site) }}
+{% endblock %}

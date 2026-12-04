@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="{{ lang|default(site.language) }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page_title %}{{ page_title }} – {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ description|default(site.description) }}">
+<link rel="canonical" href="{{ site.url }}{{ path }}">
+<meta property="og:type" content="{{ og_type|default('website') }}">
+<meta property="og:title" content="{{ page_title|default(site.title) }}">
+<meta property="og:description" content="{{ description|default(site.description) }}">
+<meta property="og:url" content="{{ site.url }}{{ path }}">
+<meta property="og:image" content="{{ site.url }}/img/portrait.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title }} – Writing" href="/feed.xml">
+<link rel="stylesheet" href="/css/site.css?v={{ build_id }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">{{ site.title }}</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/writing/"{% if section == 'writing' %} aria-current="page"{% endif %}>Writing</a>
+      <a href="/work/"{% if section == 'work' %} aria-current="page"{% endif %}>Work</a>
+      <a href="/#about">About</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© {{ year }} {{ site.author }}</span>
+    <nav aria-label="Footer">
+      <a href="mailto:{{ site.email }}">Email</a>
+      <a href="{{ site.linkedin }}" rel="me">LinkedIn</a>
+      <a href="/feed.xml">RSS</a>
+      <a href="/impressum/">Impressum</a>
+      <a href="/datenschutz/">Datenschutz</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

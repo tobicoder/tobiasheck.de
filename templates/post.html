@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap reading">
+  <article class="article">
+    <a class="more" href="/writing/">← All writing</a>
+    <header class="article-head">
+      <ul class="tags" aria-label="Topics">
+        {% for t in post.tag_links %}<li><a class="tag" href="{{ t.url }}">{{ t.name }}</a></li>{% endfor %}
+      </ul>
+      <h1>{{ post.title }}</h1>
+      <p class="muted" style="margin:0;font-size:15px"><time datetime="{{ post.date_iso }}">{{ post.date_label }}</time> · {{ post.kind_label }} · {{ post.read }} min read{% if post.draft %} · <strong style="color:#B4530A">DRAFT</strong>{% endif %}</p>
+    </header>
+
+    <div class="prose">
+      {{ post.html|safe }}
+    </div>
+
+    <aside class="author" aria-label="About the author">
+      <img src="/img/portrait.jpg" alt="" width="72" height="72">
+      <div>
+        <strong>{{ site.author }}</strong>
+        <span>{{ site.author_box }} Thoughts? <a href="mailto:{{ site.email }}?subject={{ post.title|urlencode }}">Write me</a> or reply on <a href="{{ site.linkedin }}">LinkedIn</a>.</span>
+      </div>
+    </aside>
+
+    {% if related %}
+    <nav class="related" aria-label="Related posts">
+      <h2>More on {{ post.tags[0] }}</h2>
+      {% for r in related %}
+      <a href="{{ r.url }}"><strong>{{ r.title }}</strong><span>{{ r.date_label }} · {{ r.kind_label }} · {{ r.read }} min read</span></a>
+      {% endfor %}
+    </nav>
+    {% endif %}
+  </article>
+</div>
+{% endblock %}

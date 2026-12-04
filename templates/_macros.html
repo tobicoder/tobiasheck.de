@@ -1,0 +1,35 @@
+{% macro card(p) -%}
+<a class="card" href="{{ p.url }}">
+  <span class="taglist">{{ p.tags|join(' · ') }}</span>
+  <h3>{{ p.title }}</h3>
+  <p>{{ p.excerpt }}</p>
+  <span class="meta">{{ p.date_label }} · {{ p.kind_label }} · {{ p.read }} min read</span>
+</a>
+{%- endmacro %}
+
+{% macro row(p) -%}
+<li>
+  <a class="postrow" href="{{ p.url }}">
+    <time datetime="{{ p.date_iso }}">{{ p.date_label }}</time>
+    <div class="body">
+      <div class="rowtop"><span class="kind{% if p.kind == 'note' %} kind-note{% endif %}">{{ p.kind_label }}</span><span class="taglist">{{ p.tags|join(' · ') }}</span></div>
+      <h2>{{ p.title }}</h2>
+      <p>{{ p.excerpt }}</p>
+      <span class="muted" style="font-size:14px">{{ p.read }} min read</span>
+    </div>
+  </a>
+</li>
+{%- endmacro %}
+
+{% macro contact(site) -%}
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>{{ site.home.contact_title }}</h2>
+    <p>{{ site.home.contact_text }}</p>
+    <div class="btns">
+      <a class="btn btn-light" href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <a class="btn btn-outline-light" href="{{ site.linkedin }}">LinkedIn</a>
+    </div>
+  </div>
+</section>
+{%- endmacro %}

@@ -1,0 +1,35 @@
+# Grundeinstellungen der Seite. Texte hier ändern, dann neu bauen.
+title: Tobias Heck
+url: https://tobiasheck.de
+cname: tobiasheck.de   # eigene Domain (für GitHub Pages)
+language: en
+description: "Tobias Heck – climate, energy, politics and AI. Personal homepage and writing."
+author: Tobias Heck
+email: th@tobiasheck.de
+linkedin: https://www.linkedin.com/in/tobiheck
+
+home:
+  eyebrow: "Climate · Politics · AI · Life"
+  headline: "Hi, I'm Tobias. I work on climate, think a lot about politics and technology – and write about it here."
+  intro: "Based in Essen, Germany. Group Lead Climate Change at RWE, political scientist by training, curious about what AI changes for how we work and solve problems."
+  about:
+    - "I studied political science in Mannheim, Hong Kong, Munich and Barcelona, worked in a state parliament and then moved into the energy industry. Since 2017 I have worked on sustainability and climate – first at innogy, since 2019 at RWE."
+    - "This site is my place for thoughts that don't fit into a LinkedIn post: short notes and longer pieces, on climate and energy, politics, AI – and whatever else is on my mind."
+  contact_title: "Say hello."
+  contact_text: "Thoughts on something I wrote, or want to talk climate, energy or AI? Write me."
+
+writing_intro: "Short notes and longer essays on climate, energy, politics, AI – and whatever else is on my mind."
+author_box: "Works on climate in the energy industry. Writes about climate, politics and AI."
+
+# Themen (Tags). Reihenfolge = Reihenfolge der Filter. Neue Tags in Artikeln funktionieren auch ohne Eintrag hier.
+topics:
+  - name: Climate
+    text: "Targets, transition plans and what actually moves emissions."
+  - name: Energy
+    text: "The energy transition from the inside of the industry."
+  - name: Politics
+    text: "Policy, regulation and the economics behind them."
+  - name: AI
+    text: "Learning to build with AI, and where it actually helps."
+  - name: Personal
+    text: "Everything else that's on my mind."
