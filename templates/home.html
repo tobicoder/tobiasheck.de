@@ -1,18 +1,10 @@
 {% extends "base.html" %}
 {% from "_macros.html" import card, contact %}
 {% block content %}
-<section class="hero">
+<section class="intro">
   <div class="wrap">
-    <div class="hero-text">
-      <p class="eyebrow">{{ site.home.eyebrow }}</p>
-      <h1 class="display">{{ site.home.headline }}</h1>
-      <p class="lead">{{ site.home.intro }}</p>
-      <div class="btns">
-        <a class="btn btn-primary" href="/writing/">Read my writing</a>
-        <a class="btn btn-ghost" href="/work/">About my work</a>
-      </div>
-    </div>
-    <img class="hero-photo" src="/img/portrait.jpg" alt="Portrait of {{ site.author }}" width="340" height="425">
+    <p class="intro-text">{{ site.home.intro }}</p>
+    <p class="intro-links"><a href="/writing/">Writing →</a><a href="/work/">Work →</a></p>
   </div>
 </section>
 

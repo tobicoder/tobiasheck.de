@@ -14,7 +14,7 @@ Diese Website setzt keine Cookies, nutzt keine Analyse- oder Tracking-Tools und 
 
 ## Hosting
 
-Diese Website wird bei [HOSTER, z. B. GitHub Pages (GitHub Inc., USA)] gehostet. Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Abrufs und die aufgerufene Seite, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und funktionsfähigen Angebot). [BEI EINEM HOSTER AUSSERHALB DER EU: Hinweis auf die Grundlage der Datenübermittlung ergänzen, z. B. EU-US Data Privacy Framework.]
+Diese Website wird über GitHub Pages gehostet (GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA). Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Abrufs und die aufgerufene Seite, um die Website auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und funktionsfähigen Angebot). Dabei können Daten in die USA übermittelt werden; GitHub stützt solche Übermittlungen auf die EU-Standardvertragsklauseln (Art. 46 DSGVO). Weitere Informationen: [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Kontakt per E-Mail
 

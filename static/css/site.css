@@ -84,6 +84,13 @@ h1, h2, h3 { margin: 0; color: var(--ink); }
 .hero-photo { flex: 1 1 260px; max-width: 340px; aspect-ratio: 4 / 5; border-radius: 24px; object-fit: cover; object-position: 30% center; background: var(--line); }
 @media (max-width: 640px) { .hero .wrap { padding-top: 40px; padding-bottom: 64px; gap: 40px; } .hero-photo { max-width: 240px; } }
 
+/* Quiet intro (home) */
+.intro .wrap { padding-top: 56px; padding-bottom: 72px; }
+.intro-text { margin: 0; max-width: 680px; font-size: clamp(20px, 2.2vw, 24px); line-height: 1.5; color: var(--text); }
+.intro-links { margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px; font-weight: 600; }
+.intro-links a { text-decoration: none; padding: 10px 0; }
+@media (max-width: 640px) { .intro .wrap { padding-top: 32px; padding-bottom: 48px; } }
+
 /* Cards */
 .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .grid-topics { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }

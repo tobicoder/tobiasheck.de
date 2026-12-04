@@ -7,8 +7,8 @@ description: Impressum und Anbieterkennzeichnung
 ## Angaben gemäß § 5 DDG
 
 Tobias Heck  
-[STRASSE UND HAUSNUMMER ODER LADUNGSFÄHIGE C/O-ANSCHRIFT]  
-[PLZ ORT]  
+Ratsherrnweg 5  
+45130 Essen  
 Deutschland
 
 ## Kontakt

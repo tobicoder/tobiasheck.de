@@ -12,7 +12,7 @@ Persönliche Homepage mit Blog. Die Artikel sind einfache Textdateien (Markdown)
 | `data/site.yml` | Texte der Startseite, Themen/Tags, E-Mail, LinkedIn |
 | `data/work.yml` | Inhalte der Seite „Work“ (Werdegang, Schwerpunkte) |
 | `templates/` | HTML-Vorlagen (Layout) |
-| `static/` | CSS, Schriften, Foto, Favicon |
+| `static/` | CSS, Schriften, Bilder für Artikel (`static/img/`), Favicon |
 | `build.py` | Baut die Seite nach `dist/` |
 
 ## Einen Artikel schreiben
@@ -54,9 +54,6 @@ Neue Artikel danach: Datei anlegen, committen, pushen – fertig. Geht auch dire
 
 ## Vor dem Livegang
 
-- [ ] Impressum: Anschrift eintragen (`content/pages/impressum.md`)
-- [ ] Datenschutz: Hoster eintragen (`content/pages/datenschutz.md`)
 - [ ] Beispiel-Artikel löschen (`content/posts/2026-12-0*-example-*.md`)
-- [ ] Neues Foto nach `static/img/portrait.jpg` legen (Hochformat, ca. 800 × 1000 px)
 
 Schriften: Inter und Lora (SIL Open Font License), lokal eingebunden – es werden keine Google-Fonts-Server aufgerufen.
