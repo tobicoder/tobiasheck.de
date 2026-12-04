@@ -1,0 +1,40 @@
+# Inhalte der Seite "About" – persönlich zuerst, dann der Beruf.
+# intro: persönliche Absätze oben · work_intro: kurzer Absatz zum Beruf
+
+intro:
+- I studied political science in Mannheim, Hong Kong, Munich and Barcelona, worked in a state parliament and then moved into the energy industry. Since 2017 I have worked on sustainability and climate – first at innogy, since 2019 at RWE.
+- 'This site is my place for thoughts that don''t fit into a LinkedIn post: short notes and longer pieces, on climate and energy, politics, AI – and whatever else is on my mind.'
+work_intro:
+- Since 2023 I have been Group Lead Climate Change at RWE, in Group Sustainability / Climate Strategy. My work sits where policy, technical detail and the business case meet – in German and English.
+focus:
+- title: Regulatory strategy
+  text: Tracking EU and German climate frameworks and what they mean for the business.
+- title: GHG accounting
+  text: Emissions accounting, forecasting and the evolving GHG Protocol.
+- title: Climate risk
+  text: Building the capability to assess physical climate risk for generation assets.
+- title: Investor communications
+  text: Explaining climate strategy clearly to investors and stakeholders.
+experience:
+- when: Since 2023
+  title: RWE AG · Group Lead Climate Change
+  text: Central coordinator of climate strategy and action at RWE Group – climate transition plan, targets and actions, internal engagement and external representation.
+- when: 2019 – 2023
+  title: RWE AG · Manager, Group Sustainability
+  text: New sustainability strategy, emissions accounting process, climate strategy, ESG ratings and stakeholder engagement.
+- when: 2017 – 2019
+  title: innogy SE · Manager, Corporate Responsibility
+  text: Non-financial reporting, ESG ratings, sustainability profile and communication.
+- when: 2016 – 2017
+  title: Allianz SE · Executive Assistant to the Chief HR Officer
+  text: Board and committee preparation, HR change communication.
+- when: 2012 – 2015
+  title: State Parliament of Baden-Württemberg · Head of Office
+  text: Legislative processes, speeches and press work for a Member of Parliament.
+education:
+- title: M.A. Political Science
+  text: Universitat Pompeu Fabra, Barcelona & LMU Munich (double degree), 2015 – 2017
+- title: B.A. Political Science
+  text: University of Mannheim, 2009 – 2012, incl. exchange term at the Chinese University of Hong Kong
+- title: Fellow
+  text: of the German National Academic Foundation (Studienstiftung), 2010 – 2017

@@ -111,7 +111,7 @@ def load_posts(include_drafts):
 
 def build(include_drafts=False):
     site = yaml.safe_load((ROOT / "data" / "site.yml").read_text(encoding="utf-8"))
-    work = yaml.safe_load((ROOT / "data" / "work.yml").read_text(encoding="utf-8"))
+    about = yaml.safe_load((ROOT / "data" / "about.yml").read_text(encoding="utf-8"))
     posts = load_posts(include_drafts)
 
     # Topics: configured ones first (in order), then any extra tags used in posts.
@@ -154,7 +154,9 @@ def build(include_drafts=False):
         related = [r for r in posts if r is not p and p["tags"] and p["tags"][0] in r["tags"]][:3]
         write(p["url"], "post.html", post=p, related=related, section="writing", page_title=p["title"],
               description=p["excerpt"], og_type="article")
-    write("/work/", "work.html", work=work, section="work", page_title="Work", description=work["intro"])
+    write("/about/", "about.html", about=about, section="about", page_title="About",
+          description=about["intro"][0])
+    write("/work/", "redirect.html", target="/about/")  # old address
 
     # Legal and other plain pages (content/pages/*.md -> /<name>/)
     for path in sorted((ROOT / "content" / "pages").glob("*.md")):
@@ -200,7 +202,7 @@ def write_feed(site, posts):
 
 
 def write_sitemap(site, posts, topics):
-    urls = ["/", "/writing/", "/work/", "/impressum/", "/datenschutz/"]
+    urls = ["/", "/writing/", "/about/", "/impressum/", "/datenschutz/"]
     urls += [t["url"] for t in topics if any(t["name"] in p["tags"] for p in posts)]
     urls += [p["url"] for p in posts]
     body = "".join(f"<url><loc>{site['url']}{u}</loc></url>" for u in urls)

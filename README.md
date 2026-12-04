@@ -10,7 +10,7 @@ Persönliche Homepage mit Blog. Die Artikel sind einfache Textdateien (Markdown)
 | `content/posts/_vorlage.md` | Vorlage für neue Artikel (wird nicht veröffentlicht) |
 | `content/pages/` | Impressum und Datenschutz |
 | `data/site.yml` | Texte der Startseite, Themen/Tags, E-Mail, LinkedIn |
-| `data/work.yml` | Inhalte der Seite „Work“ (Werdegang, Schwerpunkte) |
+| `data/about.yml` | Inhalte der Seite „About“ (persönlicher Teil, Beruf, Werdegang) |
 | `templates/` | HTML-Vorlagen (Layout) |
 | `static/` | CSS, Schriften, Bilder für Artikel (`static/img/`), Favicon |
 | `build.py` | Baut die Seite nach `dist/` |

@@ -179,6 +179,18 @@ a.card:hover { border-color: #BDBDB5; color: var(--ink); transform: translateY(-
 .small-head { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--subtle); margin: 40px 0 16px; }
 .focus-num { font-family: var(--display); font-size: 14px; font-weight: 600; color: var(--accent); }
 
+/* About page */
+.h1 { font-family: var(--display); font-weight: 600; font-size: clamp(34px, 5vw, 48px); letter-spacing: -0.02em; line-height: 1.1; }
+.about { padding-bottom: 120px; display: flex; flex-direction: column; gap: 24px; }
+.about .page-head { padding-bottom: 8px; }
+.about section { display: flex; flex-direction: column; gap: 16px; margin-top: 32px; }
+.about-h2 { font-family: var(--display); font-weight: 600; font-size: 24px; letter-spacing: -0.01em; padding-top: 24px; border-top: 1px solid var(--line); }
+.focus-list { margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px 32px; }
+.focus-list dt { font-weight: 600; font-size: 16px; }
+.focus-list dd { margin: 2px 0 0; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.about .timeline li { padding: 18px 0; }
+.about .timeline .when { flex-basis: 120px; }
+
 /* Legal pages */
 .legal { padding: 48px 0 120px; }
 .legal .prose-sans { font-size: 17px; line-height: 1.65; color: var(--text); }

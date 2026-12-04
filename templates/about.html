@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap reading about">
+  <header class="page-head">
+    <h1 class="h1">About</h1>
+  </header>
+
+  <div class="prose-block">
+    {% for para in about.intro %}<p>{{ para }}</p>{% endfor %}
+  </div>
+
+  <section aria-labelledby="work">
+    <h2 id="work" class="about-h2">Work</h2>
+    <div class="prose-block">
+      {% for para in about.work_intro %}<p>{{ para }}</p>{% endfor %}
+    </div>
+    <dl class="focus-list">
+      {% for f in about.focus %}<div><dt>{{ f.title }}</dt><dd>{{ f.text }}</dd></div>{% endfor %}
+    </dl>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience" class="about-h2">Experience</h2>
+    <ol class="timeline">
+      {% for e in about.experience %}
+      <li><span class="when">{{ e.when }}</span><div class="what"><strong>{{ e.title }}</strong><span>{{ e.text }}</span></div></li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education" class="about-h2">Education</h2>
+    <ul class="edu">
+      {% for e in about.education %}<li><strong style="font-weight:600">{{ e.title }}</strong> – {{ e.text }}</li>{% endfor %}
+    </ul>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h" class="about-h2">Get in touch</h2>
+    <p style="margin:0;font-size:18px;line-height:1.65;color:var(--text)">Thoughts on something I wrote, or want to talk climate, energy or AI? Email <a href="mailto:{{ site.email }}">{{ site.email }}</a> or find me on <a href="{{ site.linkedin }}">LinkedIn</a>.</p>
+  </section>
+</div>
+{% endblock %}
