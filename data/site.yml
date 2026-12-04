@@ -1,7 +1,7 @@
 # Grundeinstellungen der Seite. Texte hier ändern, dann neu bauen.
 title: Tobias Heck
-url: https://tobiasheck.de
-cname: tobiasheck.de   # eigene Domain (für GitHub Pages)
+url: https://www.tobiasheck.de
+cname: www.tobiasheck.de   # eigene Domain (für GitHub Pages)
 language: en
 description: "Tobias Heck – climate, energy, politics and AI. Personal homepage and writing."
 author: Tobias Heck
