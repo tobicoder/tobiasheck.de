@@ -8,6 +8,9 @@ author: Tobias Heck
 email: th@tobiasheck.de
 linkedin: https://www.linkedin.com/in/tobiheck
 
+# Besucherstatistik (Plausible, cookielos). Zeile auskommentieren = Statistik aus.
+plausible_script: https://plausible.io/js/pa-jLKlaK-NiENh4YED8P5Dk.js
+
 home:
   intro: "I work on climate in the energy industry – currently as Group Lead Climate Change at RWE in Essen. Here I write about climate, energy, politics and AI."
   contact_title: "Say hello."
