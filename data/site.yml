@@ -37,3 +37,6 @@ topics:
     text: "Life as a dad – and what it changes."
   - name: Personal
     text: "Everything else that's on my mind."
+
+# Hinweis über Artikeln vom alten Blog (Front Matter: legacy: true)
+legacy_note: "Dieser Text stammt aus meinem alten Blog aus den Jahren 2010 bis 2017. Manches ist inzwischen überholt – ich lasse ihn trotzdem so stehen, wie ich ihn damals geschrieben habe."

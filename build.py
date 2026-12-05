@@ -100,6 +100,8 @@ def load_posts(include_drafts):
             "slug": slug,
             "url": f"/writing/{slug}/",
             "draft": draft,
+            "legacy": bool(meta.get("legacy", False)),
+            "lang": meta.get("lang"),
         })
     posts.sort(key=lambda p: (p["date"], p["title"]), reverse=True)
     slugs = [p["slug"] for p in posts]
@@ -153,7 +155,7 @@ def build(include_drafts=False):
     for p in posts:
         related = [r for r in posts if r is not p and p["tags"] and p["tags"][0] in r["tags"]][:3]
         write(p["url"], "post.html", post=p, related=related, section="writing", page_title=p["title"],
-              description=p["excerpt"], og_type="article")
+              description=p["excerpt"], og_type="article", lang=p["lang"])
     write("/about/", "about.html", about=about, section="about", page_title="About",
           description=about["intro"][0])
     write("/work/", "redirect.html", target="/about/")  # old address

@@ -11,6 +11,10 @@
       <p class="muted" style="margin:0;font-size:15px"><time datetime="{{ post.date_iso }}">{{ post.date_label }}</time> · {{ post.kind_label }} · {{ post.read }} min read{% if post.draft %} · <strong style="color:#B4530A">DRAFT</strong>{% endif %}</p>
     </header>
 
+    {% if post.legacy %}
+    <p class="legacy-note">{{ site.legacy_note }}</p>
+    {% endif %}
+
     <div class="prose">
       {{ post.html|safe }}
     </div>

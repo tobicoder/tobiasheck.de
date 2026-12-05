@@ -170,6 +170,7 @@ a.card:hover { border-color: var(--card-hover); color: var(--ink); transform: tr
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .tag { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); text-decoration: none; padding: 6px 12px; border: 1.5px solid var(--accent-soft); border-radius: 999px; }
 .tag:hover { border-color: var(--accent); }
+.legacy-note { margin: 0 0 32px; padding: 14px 18px; border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.55; color: var(--subtle); }
 .prose { font-family: var(--serif); font-size: 20px; line-height: 1.7; color: var(--prose); }
 .prose > * { margin: 0 0 24px; }
 .prose > :first-child { font-size: 22px; line-height: 1.6; color: var(--ink); }
